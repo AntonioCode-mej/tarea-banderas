@@ -1,0 +1,185 @@
+/*Bandera de Francia*/
+
+#Azul, .Blanco1, #Rojo {
+    background-color: blue;
+    width: 50px;
+    height: 100px;
+    float: left;
+}
+
+.Blanco1{
+    background-color: white;
+    height: 98px;
+    width: 48px;
+    border: 1px solid gray
+}
+
+#Rojo {
+    background-color: red;
+    height: 100;
+    width: 50;
+    margin-bottom: 3px;
+}
+
+/*Bandera de Alemania*/
+
+#negro {
+    background-color: black;
+    height: 30px;
+    width: 150px;
+    clear: both;
+}
+.Rojo1 {
+    background-color:red;
+    height: 30px;
+    width: 150px;
+    clear: both;
+    margin-bottom: 3px;
+}
+
+#amarillo {
+    background-color: yellow;
+    height: 30px;
+    width: 150px;
+    margin-bottom: 3px;
+}
+
+/*Bandera de Italia*/
+
+#verde, .Blanco, #rojo2{
+    background-color: green;
+    height: 100px;
+    width: 50px;
+    float: left;
+}
+
+#rojo2 {
+    background-color: red;
+    height: 100px;
+    width: 50px;
+    margin-bottom: 3px;
+}
+
+/*Bamdera de Los Paises Bajos*/
+
+#blanco3 {
+    clear: both;
+    background-color: white;
+    width: 148px;
+    height: 30px;
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+}
+
+#azul3 {
+    background-color: blue;
+    width: 150px;
+    height: 30px;
+    margin-bottom: 3px;
+}
+
+/* Bandera de Rusia*/
+
+#blanco4 {
+    background-color: white;
+    height: 29px;
+    width: 148px;
+    border-top: 1px solid gray;
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+}
+
+#azul4 {
+    background-color: blue;
+    height: 30px;
+    width: 150px;
+
+}
+
+
+/*Bandera de Belgica*/
+
+#negro5, #amarillo5, #rojo5 {
+    background-color: black;
+    height: 100px;
+    width: 50px;
+    float: left;
+}
+
+#amarillo5 {
+    background-color: yellow;
+    height: 100px;
+    width: 50px;
+}
+
+#rojo5 {
+    background-color: red;
+    height: 100px;
+    width: 50px;
+    margin-bottom: 3px;
+}
+
+/*Bandera de Australia*/
+
+#blanco6 {
+    background-color: white;
+    width: 148px;
+    height: 30px;
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+    margin-bottom: 3px;
+}
+
+/*Bandera de Japon*/
+
+#Blanco7 {
+    height: 100px;
+    width: 148px;
+    background-color: white;
+    border: 1px solid gray;
+    position: relative;
+}
+
+#sol {
+    width: 50px;
+    height: 50px;
+    background: red;
+    border-radius: 50px;
+    position: absolute;
+    left: 32%;
+    bottom: 25%;
+}
+
+/*Bandera de Ucrania*/
+
+#Franja-azul {
+    height: 40px;
+    width: 150px;
+    background-color: blue; 
+    margin-top: 3px;
+}
+
+#Franja-amarilla {
+    height: 40px;
+    width: 150px;
+    background-color: yellow;
+    margin-bottom: 3px;
+}
+
+/*Bandera de Polonia*/
+
+#Franja-blanca {
+    height: 39px;
+    width: 148px;
+    border-top: 1px solid gray;
+    border-left: 1px solid gray;
+    border-right: 1px solid gray;
+    background-color: white;
+
+}
+
+#Franja-roja {
+    height: 40px;
+    width: 150px;
+    background-color: red;
+}
